@@ -1,33 +1,22 @@
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <img src="banner-light.svg" alt="Animated pixel art: a bull runs along the harbour in Warnemünde, past the lighthouse and a ferry. It flattens a bug and jumps to collect commits. A candlestick chart is set into the quay wall." width="100%">
-</picture>
-</p>
+<p><picture>
+<source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="img/hero-light.png">
+<source media="(prefers-reduced-motion: reduce)" srcset="img/hero-dark.png">
+<source media="(prefers-color-scheme: light)" srcset="img/hero-light.webp">
+<img src="img/hero-dark.webp" alt="A quiet GitHub page. The contribution squares turn into a Nasdaq candlestick chart, then a black bull breaks through the page and stands in front of the name VARRASY in cracked stone." width="100%">
+</picture></p>
 
-I study economics at the University of Rostock, on Germany's Baltic coast. In my spare time I work with futures market data and build small tools around it, such as MCP servers for trading software.
+I study economics at the University of Rostock, on Germany's Baltic coast. The chart that gets destroyed up there is real: the last 30 daily candles of the Nasdaq-100 future in 2026, up to 30 December.
 
-I'm new to open source. My first pull request fixes a broken example in [tldr-pages](https://github.com/tldr-pages/tldr/pull/26523).
+## I trade
 
-**What I'm starting with**
+Nasdaq futures. I spend more time testing ideas on historical data than placing orders, and most ideas don't survive the test.
 
-- Reproducing bugs in market data libraries on Windows
-- German translations and documentation
-- Checking exchange calendars and trading hours for futures
+## I build
 
-I build with AI coding assistants, and this banner was made with one too. When one helped with a pull request, I say so there.
+Small tools around futures market data, such as MCP servers for trading software. I'm new to open source. My first pull request fixes a broken example in [tldr-pages](https://github.com/tldr-pages/tldr/pull/26523). Next on my list: bugs in market data libraries on Windows, German translations, and exchange calendars.
 
-<details>
-<summary>What's in the banner?</summary>
-<br>
+I build with AI coding assistants, and everything on this page was made with one. When one helped with a pull request, I say so there.
 
-The skyline runs from Rostock's gabled houses and St. Peter's Church past the port cranes to the lighthouse and the Teepott in Warnemünde. The chart in the wall is real: 30 daily candles of the Nasdaq-100 future, up to 30 December 2026. Switch GitHub to light mode and the harbour gets daylight.
+## I lift
 
-</details>
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="footer-dark.svg">
-  <img src="footer-light.svg" alt="The same bull asleep on the quay" width="100%">
-</picture>
-</p>
+Three days a week: upper body, legs, upper body. No backtest needed.
