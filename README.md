@@ -13,5 +13,3 @@ I'm new to open source and learning as I go.
 - Checking exchange calendars and trading hours for futures
 
 I build with AI coding assistants. When one helped with a pull request, I say so there.
-
-My contributions are listed in [oss-contributions](https://github.com/varrasy1/oss-contributions).
