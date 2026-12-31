@@ -1,4 +1,4 @@
-<img src="header.svg" alt="Git branches merging into one line" width="100%">
+<img src="header.svg" alt="Pixel art bull next to git branches merging into one line" width="100%">
 
 # Hi, I'm Varrasy
 
