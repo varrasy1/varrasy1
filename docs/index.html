@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>VARRASY: Break the Chart</title>
+<meta name="description" content="A small, brutal browser game. You are the bull. Thirty real NQ days stand in the way."><meta name="theme-color" content="#0b0706">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23120a07'/%3E%3Cpath d='M6 8l9 8-9 8M17 24h10' fill='none' stroke='%23e9d3b4' stroke-width='4.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css"><script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script></head>
+<body class="load">
+<canvas id="c" tabindex="-1" role="application" aria-label="Game view. Arrow keys or A and D steer, Space charges, P pauses, M mutes."></canvas>
+<main>
+ <div id="hud" aria-hidden="true"><div id="score"></div><div id="sub"><div id="hp"></div><div id="combo"></div></div><div id="map"></div><div id="pop"></div><p id="tip"><span class="kb"><kbd>←</kbd><kbd>→</kbd> steer <kbd>Space</kbd> hold to charge</span><span class="tc">Drag to steer. Hold CHARGE.</span></p><div id="chg"><span>CHARGE</span><i><b></b></i></div></div>
+ <div id="tools"><button id="bm" type="button" aria-label="Mute sound" aria-pressed="false"></button><button id="bp" type="button" aria-label="Pause"></button></div>
+ <button id="bc" type="button" tabindex="-1" aria-label="Hold to charge">CHARGE</button>
+ <section id="title" class="panel"><div class="tx"><h1><span class="sr">Varrasy: Break the Chart</span><span id="t1"></span></h1>
+  <p id="how"><b class="r">Smash red days.</b> <b class="g">Teal days refill your charge.</b> <b>Dodge black iron.</b></p>
+  <p class="keys kb"><kbd>←</kbd><kbd>→</kbd> steer <kbd>Space</kbd> hold to charge</p><p class="keys tc">Drag to steer. Hold CHARGE to charge.</p></div>
+  <div class="row"><button id="go" class="main" type="button">Charge</button><a href="https://github.com/varrasy1">github.com/varrasy1</a></div></section>
+ <section id="end" class="panel" hidden><div class="tx"><h2 id="e1"></h2><p id="e2"></p></div><div class="row"><button id="again" class="main" type="button">Run again</button><a href="https://github.com/varrasy1">github.com/varrasy1</a></div></section>
+ <section id="pause" hidden role="dialog" aria-modal="true" aria-labelledby="p1"><h2 id="p1"></h2><div class="row"><button id="res" class="main" type="button">Resume</button><button id="rst" class="ghost" type="button">Restart</button><a href="https://github.com/varrasy1">github.com/varrasy1</a></div></section>
+ <p id="live" class="sr" role="status" aria-live="polite"></p>
+ <div id="msg"><strong>VARRASY</strong><span id="mt">Waking the bull</span><noscript>This game needs JavaScript. <a href="https://github.com/varrasy1">github.com/varrasy1</a></noscript></div>
+</main><script type="module" src="js/app.js"></script></body></html>
