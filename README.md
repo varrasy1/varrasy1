@@ -5,7 +5,7 @@
 <img src="img/hero-dark.webp" alt="A quiet GitHub page. The contribution squares turn into a Nasdaq candlestick chart, then a black bull breaks through the page and stands in front of the name VARRASY in cracked stone." width="100%">
 </picture></p>
 
-I study economics at the University of Rostock, on Germany's Baltic coast. The chart that gets destroyed up there is real: the last 30 daily candles of the Nasdaq-100 future in 2026, up to 30 December.
+I study economics. The chart that gets destroyed up there is real: the last 30 daily candles of the Nasdaq-100 future in 2026, up to 30 December.
 
 ## I trade
 
